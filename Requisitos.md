@@ -42,5 +42,7 @@ Portfolio: [Artstation Ximo Font](https://www.artstation.com/ximoko)
 
 ###### *Agradecimientos del equipo Proteus.*
 
+[Clica aquí para ir a Características](características)
 
+[Clica aquí para ir a Home](Home)
 
