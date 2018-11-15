@@ -11,3 +11,6 @@ Business
 
 De momento estamos en desarrollo.
 
+[Clica aquí para ir a Home](home)
+
+[Clica aquí para ir a Requisitos](requisitos)
